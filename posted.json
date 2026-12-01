@@ -732,5 +732,19 @@
     "facebook_story_status": "posted",
     "instagram_story_status": "posted",
     "tiktok_status": "sent"
+  },
+  "10322312331495": {
+    "product_title": "Anker Zolo 20W Type-C Charger",
+    "handle": "anker-zolo-20w-type-c-charger",
+    "image": "https://cdn.shopify.com/s/files/1/0808/8469/5271/files/anker-zolo-20w-1-hero.jpg?v=1790428088&format=pjpg",
+    "price": "2600.00",
+    "last_posted_at": "2026-12-01T07:26:41.391Z",
+    "cycle_number": 1,
+    "format": "carousel",
+    "facebook_status": "posted",
+    "instagram_status": "posted",
+    "facebook_story_status": "posted",
+    "instagram_story_status": "posted",
+    "tiktok_status": "prepared"
   }
 }
