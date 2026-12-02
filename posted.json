@@ -746,5 +746,19 @@
     "facebook_story_status": "posted",
     "instagram_story_status": "posted",
     "tiktok_status": "sent"
+  },
+  "10444206538983": {
+    "product_title": "Google Chromecast with Google TV (HD) — Snow, Slightly Used",
+    "handle": "google-chromecast-with-google-tv-hd",
+    "image": "https://cdn.shopify.com/s/files/1/0808/8469/5271/files/google-chromecast-with-google-tv-hd-1.jpg?v=1796119498&format=pjpg",
+    "price": "9500.00",
+    "last_posted_at": "2026-12-02T14:14:09.831Z",
+    "cycle_number": 1,
+    "format": "reel",
+    "facebook_status": "posted",
+    "instagram_status": "posted",
+    "facebook_story_status": "posted",
+    "instagram_story_status": "posted",
+    "tiktok_status": "prepared"
   }
 }
