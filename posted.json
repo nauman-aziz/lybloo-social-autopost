@@ -774,5 +774,19 @@
     "facebook_story_status": "posted",
     "instagram_story_status": "posted",
     "tiktok_status": "sent"
+  },
+  "10322312200423": {
+    "product_title": "JBL Tune 310C Type-C Handsfree",
+    "handle": "jbl-tune-310c-type-c-handsfree",
+    "image": "https://cdn.shopify.com/s/files/1/0808/8469/5271/files/jbl-tune-310c-type-c-handsfree-1-n.jpg?v=1790859396&format=pjpg",
+    "price": "2999.00",
+    "last_posted_at": "2026-12-04T13:58:30.982Z",
+    "cycle_number": 1,
+    "format": "reel",
+    "facebook_status": "posted",
+    "instagram_status": "posted",
+    "facebook_story_status": "posted",
+    "instagram_story_status": "posted",
+    "tiktok_status": "prepared"
   }
 }
