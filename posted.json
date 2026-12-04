@@ -788,5 +788,19 @@
     "facebook_story_status": "posted",
     "instagram_story_status": "posted",
     "tiktok_status": "sent"
+  },
+  "10322312167655": {
+    "product_title": "Anker Nano 45W Charger with Smart Display",
+    "handle": "anker-nano-45w-charger-with-smart-display",
+    "image": "https://cdn.shopify.com/s/files/1/0808/8469/5271/files/anker-nano-45w-1-hero.jpg?v=1790428060&format=pjpg",
+    "price": "6799.00",
+    "last_posted_at": "2026-12-04T23:36:48.024Z",
+    "cycle_number": 1,
+    "format": "carousel",
+    "facebook_status": "posted",
+    "instagram_status": "posted",
+    "facebook_story_status": "posted",
+    "instagram_story_status": "posted",
+    "tiktok_status": "prepared"
   }
 }
