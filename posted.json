@@ -802,5 +802,19 @@
     "facebook_story_status": "posted",
     "instagram_story_status": "posted",
     "tiktok_status": "sent"
+  },
+  "10322312134887": {
+    "product_title": "Anker Zolo 70W Charger — 4 Ports (A121C)",
+    "handle": "anker-zolo-70w-4-port-charger-a121c",
+    "image": "https://cdn.shopify.com/s/files/1/0808/8469/5271/files/anker-zolo-70w-1-hero.jpg?v=1790428051&format=pjpg",
+    "price": "8999.00",
+    "last_posted_at": "2026-12-05T13:55:45.655Z",
+    "cycle_number": 1,
+    "format": "reel",
+    "facebook_status": "posted",
+    "instagram_status": "posted",
+    "facebook_story_status": "posted",
+    "instagram_story_status": "posted",
+    "tiktok_status": "prepared"
   }
 }
