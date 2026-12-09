@@ -54,7 +54,7 @@ export async function buildStoryImage(product, imageUrl) {
     text { font-family: 'Inter', 'Segoe UI', 'DejaVu Sans', 'Liberation Sans', Arial, sans-serif; }
   </style>
   <text x="${WIDTH / 2}" y="335" text-anchor="middle" font-size="60" font-weight="700" fill="#1d1d1f" letter-spacing="-1">Lybloo</text>
-  <text x="${WIDTH / 2}" y="390" text-anchor="middle" font-size="30" fill="#6e6e73">New on the store</text>
+  <text x="${WIDTH / 2}" y="390" text-anchor="middle" font-size="30" fill="#6e6e73">${product.reposted ? 'Available now' : 'New on the store'}</text>
   <rect x="${(WIDTH - PHOTO) / 2}" y="${PHOTO_TOP}" width="${PHOTO}" height="${PHOTO}" rx="48" fill="#ffffff"/>
   ${title
     .map(

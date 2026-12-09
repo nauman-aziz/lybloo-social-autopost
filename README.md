@@ -44,7 +44,7 @@ Untick it to post for real once. After that, the schedule runs by itself.
 
 ## Feed formats and hashtags
 
-Runs alternate between two feed formats, both on Facebook and Instagram:
+Runs alternate between two feed formats, both on Facebook and Instagram (each run uses the opposite of the last post):
 
 - **Reel** (`reel.mjs`): an ~12-second 1080×1920 video. It opens on the story card, shows up to three more product
   photos with a slow zoom, and ends on a price and "lybloo.com" card. It's rendered with ffmpeg and uploaded straight to
@@ -122,6 +122,6 @@ When any of these is missing, or the product isn't approved in the catalog yet, 
 ## Notes
 
 - Locally: `DRY_RUN=1 node post.mjs` (Node 20 or newer).
-- When every product has been posted, the runs log "Nothing new to post". To start over, empty `posted.json`.
+- When every product has been posted, each run reposts the product posted longest ago (its `cycle_number` goes up by one, and its story card says "Available now" instead of "New on the store"). New products always go first. With 61 products at two posts a day, each one comes back about once a month.
 - GitHub can delay scheduled runs by a few minutes, and it pauses schedules in repos with no activity for 60 days.
   The bot's commit after each post counts as activity, so this only matters once every product has been posted.

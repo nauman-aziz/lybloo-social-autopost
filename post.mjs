@@ -323,13 +323,22 @@ async function main() {
   const posted = JSON.parse(await readFile(STATE_FILE, 'utf8').catch(() => '{}'));
   const products = await fetchProducts();
   if (!DRY_RUN) await retryMissedInstagram(posted, products);
-  const product = products.find((p) => p.published_at && p.images?.length && !posted[p.id]);
+  const postable = products.filter((p) => p.published_at && p.images?.length);
+  // New products go first. Once every product has been posted, start the loop again with the one
+  // posted longest ago, so the feed keeps going between product launches.
+  const product =
+    postable.find((p) => !posted[p.id]) ??
+    postable.sort((a, b) => (posted[a.id].last_posted_at ?? '').localeCompare(posted[b.id].last_posted_at ?? ''))[0];
+  const repost = Boolean(product && posted[product.id]);
 
   console.log(`${products.length} products, ${Object.keys(posted).length} already posted.`);
   if (!product) {
-    console.log('Nothing new to post.');
+    console.log('Nothing to post.');
     return;
   }
+  // story.mjs reads this so a repost's card (stories, Reel, TikTok) doesn't call it new.
+  product.reposted = repost;
+  if (repost) console.log(`Nothing new, reposting the product posted longest ago (last on ${posted[product.id].last_posted_at}).`);
 
   const imageUrl = jpegUrl(product.images[0].src);
   if (PAGE_ACCESS_TOKEN) await usePageToken();
@@ -343,7 +352,9 @@ async function main() {
   );
   const imageUrls = product.images.slice(0, 10).map((image) => jpegUrl(image.src));
   // Alternate formats so followers see a mix: Reels reach non-followers, carousels earn swipes.
-  const format = process.env.FORMAT || (Object.keys(posted).length % 2 === 0 ? 'reel' : 'carousel');
+  // Flip whatever the latest post was; reposts don't add products, so a count can't drive this.
+  const latest = Object.values(posted).sort((a, b) => (b.last_posted_at ?? '').localeCompare(a.last_posted_at ?? ''))[0];
+  const format = process.env.FORMAT || (latest?.format === 'reel' ? 'carousel' : 'reel');
   const storyImage = await buildStoryImage(product, imageUrl);
   const video = format === 'reel' ? await buildReel(product, imageUrls) : null;
   console.log(`Format: ${format}, ${imageUrls.length} photo(s)${video ? `, reel ${Math.round(video.length / 1024)} KB` : ''}`);
@@ -374,7 +385,7 @@ async function main() {
     image: imageUrl,
     price: product.variants?.[0]?.price,
     last_posted_at: new Date().toISOString(),
-    cycle_number: 1,
+    cycle_number: (posted[product.id]?.cycle_number ?? 0) + 1,
     format,
   };
   const results = await Promise.allSettled([
