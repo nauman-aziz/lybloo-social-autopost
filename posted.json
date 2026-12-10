@@ -8,20 +8,25 @@
     "cycle_number": 2,
     "format": "carousel",
     "facebook_status": "posted",
-    "instagram_status": "failed",
+    "instagram_status": "posted",
     "facebook_story_status": "posted",
     "instagram_story_status": "posted",
-    "tiktok_status": "sent"
+    "tiktok_status": "sent",
+    "instagram_retried_at": "2026-12-10T20:27:04.250Z"
   },
   "10377194307815": {
     "product_title": "Belkin BoostCharge 45W Compact USB-C Charger",
     "handle": "belkin-boostcharge-45w-compact-usb-c-charger",
     "image": "https://cdn.shopify.com/s/files/1/0808/8469/5271/files/belkin-boostcharge-45w-compact-usb-c-charger-1.jpg?v=1793286214&format=pjpg",
     "price": "5999.00",
-    "last_posted_at": "2026-11-04T11:51:46.002Z",
-    "cycle_number": 1,
+    "last_posted_at": "2026-12-10T20:27:14.002Z",
+    "cycle_number": 2,
+    "format": "reel",
     "facebook_status": "posted",
-    "instagram_status": "posted"
+    "instagram_status": "posted",
+    "facebook_story_status": "posted",
+    "instagram_story_status": "posted",
+    "tiktok_status": "prepared"
   },
   "10377192145127": {
     "product_title": "UGREEN Nexode 20W GaN USB-C Charger",
